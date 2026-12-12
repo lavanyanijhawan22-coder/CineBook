@@ -1,0 +1,8 @@
+# Compiled Java files
+*.class
+
+# IDE / OS junk
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
